@@ -87,8 +87,9 @@ function onTabKeydown(event, index) {
   background: linear-gradient(to bottom, var(--bg) 0%, var(--bg) 40%, #08090f 72%, #05070d 100%);
 }
 
+/* absolute, not fixed: it scrolls away with the page instead of floating over content */
 .github-link {
-  position: fixed;
+  position: absolute;
   top: 1rem;
   right: 1rem;
   display: inline-flex;
@@ -141,7 +142,8 @@ function onTabKeydown(event, index) {
 /* --- Mobile (keep the 640px breakpoint in sync with the tab components) --- */
 @media (max-width: 640px) {
   .page {
-    margin: 1.5rem auto 4rem;
+    /* the top margin clears the GitHub link, so it never sits on the tabs */
+    margin: 2.75rem auto 4rem;
     padding: 0 1rem;
   }
 
