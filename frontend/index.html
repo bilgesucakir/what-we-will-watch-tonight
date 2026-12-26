@@ -11,10 +11,61 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
     />
-    <title>What We'll Watch Tonight</title>
+    <title>What We'll Watch Tonight: Random Letterboxd Watchlist Picker</title>
+    <meta
+      name="description"
+      content="Can't decide what to watch? Enter 1 to 4 Letterboxd usernames and get one random film from your watchlists, filtered by your streaming services."
+    />
+    <link rel="canonical" href="https://whatwewillwatchtonight.com/" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Link previews. The image URL must be absolute. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="What We'll Watch Tonight" />
+    <meta property="og:url" content="https://whatwewillwatchtonight.com/" />
+    <meta property="og:title" content="What We'll Watch Tonight: Random Letterboxd Watchlist Picker" />
+    <meta
+      property="og:description"
+      content="Enter 1 to 4 Letterboxd usernames and get one random film from your watchlists."
+    />
+    <meta property="og:image" content="https://whatwewillwatchtonight.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A red two-seat sofa and a striped bucket of popcorn" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "What We'll Watch Tonight",
+        "url": "https://whatwewillwatchtonight.com/",
+        "description": "Picks one random film from the Letterboxd watchlists of one to four people.",
+        "image": "https://whatwewillwatchtonight.com/og-image.png",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>
+    <!-- For crawlers and visitors without JavaScript, who would otherwise get a blank page. -->
+    <noscript>
+      <main style="max-width: 34rem; margin: 3rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif">
+        <h1>What We'll Watch Tonight</h1>
+        <p>
+          Can't decide what to watch? Enter your Letterboxd username, or up to four people's, and get
+          one film from your watchlists. With a group, the pick comes only from films on everyone's
+          watchlist.
+        </p>
+        <p>You can limit the pick to films on the streaming services you have in your country.</p>
+        <p>This page needs JavaScript to pick a film.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
